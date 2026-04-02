@@ -1,4 +1,11 @@
 {
+  "name": "api-estados-cidades",
+  "version": "1.0.0",
+  "description": "API desenvolvida na aula do SENAI",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
   "dependencies": {
     "cors": "^2.8.6",
     "express": "^5.2.1"
