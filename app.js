@@ -160,6 +160,9 @@ app.get('/v1/senai/help', function(request, response){
 })
 
 //Seve para inicializar a API para receber requisições
-app.listen(8080, function(){
-    console.log('API Funcionando e aguardando novas requisições ...')
+// Define a porta dinâmica do Render ou a 8080 para local
+const PORT = process.env.PORT || 8080;
+
+app.listen(PORT, function(){
+    console.log(`API Funcionando e aguardando na porta ${PORT}...`)
 })
